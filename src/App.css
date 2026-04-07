@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+}
+
+/* FUNDO */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  transition: background 0.5s;
+}
+
+/* TEXTO */
+.info {
+  text-align: center;
+  color: white;
+}
+
+.info h1 {
+  font-size: 40px;
+  color: red;
+}
+
+.info p {
+  font-size: 18px;
+}
+
+/* BOTÃO */
+.botao {
+  margin-top: 20px;
+  background: black;
+  color: red;
+  border: 2px solid red;
+  padding: 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* BOMBA */
+.bomba {
+  font-size: 60px;
+  position: absolute;
+  top: -100px;
+  animation: cair 0.8s linear forwards;
+}
+
+@keyframes cair {
+  to {
+    top: 50%;
+  }
+}
+
+/* EXPLOSÃO */
+.explosao {
+  font-size: 120px;
+}
+
+/* FLASH */
+.flash {
+  background: white !important;
+}
+
+/* FINAL */
+.vermelho {
+  background: red !important;
+}
